@@ -1,0 +1,36 @@
+name: Build macOS
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyinstaller numpy
+
+      - name: Build macOS app bundle
+        run: |
+          pyinstaller --windowed --noconfirm --clean --name PlasticGenBrainCreator brain_creator.py
+          ditto -c -k --keepParent dist/PlasticGenBrainCreator.app dist/PlasticGenBrainCreator-macOS.zip
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PlasticGenBrainCreator-macOS
+          path: dist/PlasticGenBrainCreator-macOS.zip
+          if-no-files-found: error
