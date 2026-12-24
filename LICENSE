@@ -1,0 +1,37 @@
+PlasticGen Brain Creator - Proprietary Non-Commercial, No-Replication License
+
+Copyright (c) 2026 PlasticGen / FKSstudio. All Rights Reserved.
+
+1. Ownership
+This software, including its source code, scripts, user interface, analysis
+logic, and documentation ("Software"), is the confidential, proprietary property
+of the copyright holder. This repository is private and access does not grant
+any public or open-source license.
+
+2. Permitted Use
+Subject to compliance with this License, authorized recipients may download,
+inspect, and run the Software solely for private, personal, non-commercial use
+to generate PlasticGen brain files (.pgbrain) for use with FKSstudio.
+
+3. Strict Restrictions (No Replication, No Commercial Use)
+You may NOT, without prior written permission from the copyright holder:
+  (a) Copy, reproduce, replicate, clone, or redistribute the Software or any
+      substantial portion of it, in source or compiled form.
+  (b) Publish, share, leak, or upload the Software (in whole or in part) to
+      any public repository, package registry, website, or third party.
+  (c) Sell, rent, lease, license, sublicense, or otherwise use the Software
+      for any commercial product, paid service, or revenue-generating purpose.
+  (d) Create competing tools, forks, or derivative software products based on
+      the Software's code, architecture, or unique implementation.
+  (e) Remove or alter any copyright or license notices in the Software.
+
+4. Ownership of Your Generated Brains & Music
+Output files (.pgbrain) generated from your own MIDI or audio data—and any
+musical works, recordings, or arrangements you create using those files—belong
+solely to you, including for commercial release. No royalties or attribution
+are owed to the copyright holder for your own music or custom .pgbrain files.
+
+5. No Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
