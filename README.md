@@ -1,4 +1,4 @@
-# PlasticGen Brain Creator (Private)
+# PlasticGen Brain Creator 
 
 > **License:** Proprietary — Non-Commercial, No Replication. See [LICENSE](LICENSE).
 > **Status:** Companion tool for **PlasticGen** (experimental) in FKSstudio.
