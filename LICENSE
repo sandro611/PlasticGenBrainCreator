@@ -1,37 +1,76 @@
-PlasticGen Brain Creator - Proprietary Non-Commercial, No-Replication License
+PROPRIETARY END-USER LICENSE & TERMS OF USE (EULA)
+PlasticGen Brain Creator and Associated Proprietary Assets
 
-Copyright (c) 2026 PlasticGen / FKSstudio. All Rights Reserved.
+Copyright (c) 2026 sandro611. All rights reserved.
 
-1. Ownership
-This software, including its source code, scripts, user interface, analysis
-logic, and documentation ("Software"), is the confidential, proprietary property
-of the copyright holder. This repository is private and access does not grant
-any public or open-source license.
+NOTICE: This agreement applies ONLY to the standalone PlasticGen Brain Creator
+software, its private configuration/workflow specifications, original documentation,
+brand names ("PlasticGen", "PlasticGen Brain Creator"), visual assets, and
+separately distributed starter .pgbrain model files (collectively, the "Software").
+It does NOT apply to, modify, restrict, or supersede the license of any
+third-party library or GPLv3-licensed software, including JUCE, FKSstudio
+(where licensed under GPLv3), Python, Tkinter, NumPy, or PyInstaller.
 
-2. Permitted Use
-Subject to compliance with this License, authorized recipients may download,
-inspect, and run the Software solely for private, personal, non-commercial use
-to generate PlasticGen brain files (.pgbrain) for use with FKSstudio.
+1. ACCEPTANCE AS A CONTRACT
+By downloading, installing, copying, executing, or otherwise accessing the
+Software, you ("User") agree to be bound by this agreement as a legally binding
+contract between you and sandro611 ("Owner"). If you do not agree, do not
+download, install, or use the Software.
 
-3. Strict Restrictions (No Replication, No Commercial Use)
-You may NOT, without prior written permission from the copyright holder:
-  (a) Copy, reproduce, replicate, clone, or redistribute the Software or any
-      substantial portion of it, in source or compiled form.
-  (b) Publish, share, leak, or upload the Software (in whole or in part) to
-      any public repository, package registry, website, or third party.
-  (c) Sell, rent, lease, license, sublicense, or otherwise use the Software
-      for any commercial product, paid service, or revenue-generating purpose.
-  (d) Create competing tools, forks, or derivative software products based on
-      the Software's code, architecture, or unique implementation.
-  (e) Remove or alter any copyright or license notices in the Software.
+2. OWNERSHIP, DESIGN DIRECTION & AI-ASSISTED DEVELOPMENT
+The Software implements original concepts, system design, feature architecture,
+workflows, selection, and creative direction originated and directed by the Owner
+(with software implementation assisted by artificial intelligence tools). To the
+fullest extent permitted by applicable law, the Owner retains all rights, title,
+and interest in the Software's original design, selection, arrangement, branding,
+documentation, curated starter assets, and any copyrightable expression therein.
+Any non-public source code, scoring logic, heuristics, and internal workflows
+are maintained as confidential trade secrets of the Owner.
 
-4. Ownership of Your Generated Brains & Music
-Output files (.pgbrain) generated from your own MIDI or audio data—and any
-musical works, recordings, or arrangements you create using those files—belong
-solely to you, including for commercial release. No royalties or attribution
-are owed to the copyright holder for your own music or custom .pgbrain files.
+3. LIMITED NON-COMMERCIAL LICENSE
+Subject to your strict compliance with this agreement, the Owner grants you a
+limited, revocable, non-exclusive, non-transferable, non-sublicensable license
+to download and run the compiled Software solely for personal, educational,
+research, or non-commercial music-production purposes.
 
-5. No Warranty
+4. CONTRACTUAL RESTRICTIONS (NO REPLICATION OR COPYING)
+As a contractual condition of using the Software, you agree NOT to:
+  (a) copy, duplicate, sell, rent, lease, sublicense, distribute, redistribute,
+      mirror, or host the Software (or any part of it) without prior written
+      permission (except a single personal backup copy);
+  (b) reverse engineer, decompile, disassemble, or attempt to extract non-public
+      source code, internal scoring rules, or algorithms from the Software;
+  (c) use the Software, its non-public implementation, or its documentation as a
+      blueprint or reference to replicate, clone, or build a substantially
+      similar competing product or service;
+  (d) remove, obscure, or alter any proprietary notices, branding, or license
+      files included with the Software; or
+  (e) use the Software for commercial purposes or train third-party AI/ML models
+      on the Software or its starter .pgbrain files without written permission.
+
+5. USER OUTPUTS & YOUR MUSIC
+This agreement claims NO ownership over your original musical works, audio/MIDI
+stems, or custom .pgbrain files that you generate using your own stems and data.
+You retain full ownership of your own outputs and may use them freely, including
+commercially, provided they do not bundle the Software itself.
+
+6. THIRD-PARTY & OPEN-SOURCE LICENSES
+The Software may be distributed alongside or interact with third-party software
+governed by their own licenses (including, without limitation, the Python
+Software Foundation License, BSD/MIT licenses, and GPLv3 for separate JUCE-based
+programs such as FKSstudio). Nothing in this agreement restricts any rights
+granted to you under those separate open-source licenses with respect to the
+third-party or GPLv3-licensed code alone.
+
+7. NO WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR
+NON-INFRINGEMENT. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF DATA,
+PROFITS, OR REVENUE, ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE.
+
+8. TERMINATION & SEVERABILITY
+Any breach of this agreement automatically terminates your license to use the
+Software, and you must immediately delete all copies in your possession. If any
+provision of this agreement is found unenforceable under applicable law, the
+remaining provisions shall remain in full force and effect.
